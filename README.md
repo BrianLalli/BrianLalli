@@ -4,11 +4,11 @@ Hi 👋 My name is Brian Lalli
 💼 Founder / Lead Engineer @ Moon Rooster LLC.
 ---------------------------------------
 
-*   🌍  I'm based in Scranton, PA
+*   🌍  I'm based in Doylestown, PA
 *   🖥️  See my portfolio at [Brian Lalli Portfolio](https://www.moonrooster.com/)
 *   ✉️  You can contact me at [brian@moonrooster.com](mailto:brian@moonrooster.com)
 *   🧠  I'm passionate about building products that make life simpler.
-*   🐕  Girl Dad to Aaliyah June and a 2 year old Rottsky named Moonie
+*   🐕  Girl Dad to Aaliyah June and a 5 year old Rottsky named Moonie
 
 ### Skills
 <p align="left">
